@@ -1,0 +1,13 @@
+{
+  "name": "mc-dashboard",
+  "version": "1.0.0",
+  "description": "Web dashboard to start/stop a Minecraft server with live logs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "ws": "^8.17.0"
+  }
+}
